@@ -1,0 +1,232 @@
+/* src/pages/TutorDashboard.css */
+
+.tutor-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(to right, #e0e7ff, #f8fafc);
+  font-family: "Poppins", sans-serif;
+  color: #1f2937;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(10px);
+  background: rgba(31, 41, 55, 0.9);
+  color: #f8fafc;
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.1);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.sidebar li {
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  color: #cbd5e1;
+}
+
+.sidebar li:hover {
+  background: rgba(99, 102, 241, 0.2);
+  color: #fff;
+}
+
+.sidebar li.active {
+  background: linear-gradient(90deg, #6366f1, #4f46e5);
+  color: white;
+  font-weight: 600;
+}
+
+/* Main Content */
+.dashboard-content {
+  flex: 1;
+  padding: 2rem;
+  position: relative;
+}
+
+.menu-toggle-btn {
+  background: #6366f1;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 3px 8px rgba(99, 102, 241, 0.3);
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.page-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.filter-controls {
+  display: flex;
+  gap: 1rem;
+}
+
+.search-box,
+.filter-select {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.95rem;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.search-box:focus,
+.filter-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 5px rgba(99, 102, 241, 0.4);
+}
+
+/* Table */
+.students-table-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.students-table th {
+  background: #4f46e5;
+  color: white;
+  text-align: left;
+  padding: 0.9rem 1rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.students-table td {
+  padding: 0.8rem 1rem;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.student-row:hover {
+  background: #f3f4f6;
+  transition: background 0.3s ease;
+}
+
+.no-results {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+/* Buttons */
+.action-buttons {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.btn-view {
+  background: #6366f1;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+}
+
+.btn-view:hover {
+  background: #4f46e5;
+}
+
+.btn-assign {
+  background: #10b981;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+}
+
+.btn-assign:hover {
+  background: #059669;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(5px);
+}
+
+.assign-modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 420px;
+  text-align: center;
+}
+
+.modal-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #1e293b;
+}
+
+.file-input {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+}
+
+.btn-cancel {
+  background: #9ca3af;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.btn-upload {
+  background: #16a34a;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.btn-upload:hover {
+  background: #15803d;
+}

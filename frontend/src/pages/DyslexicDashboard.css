@@ -1,0 +1,147 @@
+
+/* Main page styling */
+.dashboard-container {
+  background-color: #fffbe6; /* soft yellow background */
+  min-height: 100vh;
+  padding: 24px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Headings */
+.dashboard-title {
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #1f2937; /* dark gray */
+}
+
+/* Paragraph text */
+.dashboard-text {
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+/* Buttons - general */
+.dashboard-btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, opacity 0.2s;
+}
+
+.dashboard-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0.95;
+}
+
+/* Specific buttons */
+.btn-play {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.btn-pause {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.btn-resume {
+  background-color: #10b981;
+  color: white;
+}
+
+.btn-stop {
+  background-color: #ef4444;
+  color: white;
+}
+
+/* Controls wrapper */
+.controls-group {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Labels */
+.dashboard-label {
+  display: block;
+  margin-top: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Select dropdown */
+.dashboard-select {
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #e5e7eb;
+  background-color: white;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.dashboard-select:focus {
+  border-color: #3b82f6;
+}
+
+/* Range sliders */
+.dashboard-range {
+  width: 100%;
+  margin-top: 8px;
+  accent-color: #6366f1;
+}
+
+/* Assignments Section */
+.assignments-title {
+  margin-top: 32px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+/* Assignment card */
+.assignment-card {
+  background: white;
+  padding: 18px;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.15s ease;
+}
+
+.assignment-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Read aloud button inside cards */
+.assignment-btn {
+  margin-top: 12px;
+  background-color: #3b82f6;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.assignment-btn:hover {
+  background-color: #2563eb;
+}
+
+/* Empty state text */
+.empty-text {
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Better accessibility: focus rings */
+button:focus,
+select:focus,
+input[type="range"]:focus {
+  outline: 3px solid rgba(59, 130, 246, 0.4);
+  outline-offset: 2px;
+}
